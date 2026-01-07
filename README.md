@@ -33,7 +33,7 @@ A comprehensive analysis of sales data demonstrating data cleaning, exploration,
 
 ## 📫 Let's Connect
 
-- **GitHub**: [github.com/firda](https://github.com/firda)
+- **GitHub**: [github.com/ehzl1234](https://github.com/ehzl1234)
 - **LinkedIn**: [Your LinkedIn Profile]
 - **Email**: your.email@example.com
 
